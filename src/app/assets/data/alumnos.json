@@ -1,0 +1,5 @@
+[
+  { "id": 1, "nombre": "Juan", "apellido": "Pérez", "edad": 12, "curso": "Robótica" },
+  { "id": 2, "nombre": "Lucía", "apellido": "Gómez", "edad": 11, "curso": "Programación" },
+  { "id": 3, "nombre": "Mateo", "apellido": "López", "edad": 13, "curso": "Lego Spike" }
+]

@@ -1,0 +1,20 @@
+[
+  {
+    "id": 1,
+    "nombre": "Introducción a la Programación",
+    "descripcion": "Conceptos básicos de lógica y programación estructurada.",
+    "duracion": "8 semanas"
+  },
+  {
+    "id": 2,
+    "nombre": "Desarrollo Web con Angular",
+    "descripcion": "Curso práctico sobre desarrollo frontend usando Angular y TypeScript.",
+    "duracion": "10 semanas"
+  },
+  {
+    "id": 3,
+    "nombre": "Robótica Educativa con LEGO Spike",
+    "descripcion": "Aprendizaje STEM mediante kits de robótica educativa.",
+    "duracion": "6 semanas"
+  }
+]

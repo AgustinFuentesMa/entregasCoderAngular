@@ -1,0 +1,16 @@
+table {
+  width: 100px;
+}
+
+mat-form-field {
+  margin-bottom: 20px;
+}
+
+button {
+  margin: 2px;
+}
+
+.buscador
+{
+ justify-self: center;
+}
